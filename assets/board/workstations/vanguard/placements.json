@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "faction": "vanguard",
+  "canvas": 1254,
+  "baseSource": null,
+  "boardFrame": {
+    "width": 6.08,
+    "height": 7.7287,
+    "anchor": [
+      0.5,
+      0.5711
+    ]
+  },
+  "hpExclusion": [
+    490,
+    840,
+    310,
+    180
+  ],
+  "slots": {
+    "war-room": {
+      "rect": [
+        124,
+        257,
+        245,
+        380
+      ],
+      "contact": [
+        246.5,
+        637
+      ],
+      "footprintWidth": 201
+    },
+    "workshop": {
+      "rect": [
+        93,
+        530,
+        280,
+        340
+      ],
+      "contact": [
+        233.0,
+        870
+      ],
+      "footprintWidth": 205
+    },
+    "squads": {
+      "rect": [
+        899,
+        360,
+        245,
+        275
+      ],
+      "contact": [
+        1021.5,
+        635
+      ],
+      "footprintWidth": 201,
+      "groundBand": 1
+    },
+    "heat": {
+      "rect": [
+        860,
+        510,
+        285,
+        380
+      ],
+      "contact": [
+        1002.5,
+        890
+      ],
+      "footprintWidth": 234
+    }
+  },
+  "keepPatch": [
+    [
+      445,
+      180
+    ],
+    [
+      620,
+      210
+    ],
+    [
+      800,
+      460
+    ],
+    [
+      805,
+      785
+    ],
+    [
+      530,
+      820
+    ],
+    [
+      265,
+      740
+    ],
+    [
+      265,
+      480
+    ],
+    [
+      330,
+      340
+    ]
+  ],
+  "baseTiers": {
+    "1": "sources/base-1.png",
+    "2": "sources/base-2.png"
+  },
+  "baseReference": {
+    "p1": "base-reference-p1.webp",
+    "p2": "base-reference-p2.webp"
+  },
+  "shadowFrame": {
+    "widthScale": 2,
+    "heightScale": 1.5
+  },
+  "baseFiles": [
+    "base-1-p1.webp",
+    "base-1-p1-fog.webp",
+    "base-1-p1-shadow.webp",
+    "base-1-p2.webp",
+    "base-1-p2-fog.webp",
+    "base-1-p2-shadow.webp",
+    "base-2-p1.webp",
+    "base-2-p1-fog.webp",
+    "base-2-p1-shadow.webp",
+    "base-2-p2.webp",
+    "base-2-p2-fog.webp",
+    "base-2-p2-shadow.webp",
+    "base-3-p1.webp",
+    "base-3-p1-fog.webp",
+    "base-3-p1-shadow.webp",
+    "base-3-p2.webp",
+    "base-3-p2-fog.webp",
+    "base-3-p2-shadow.webp"
+  ],
+  "files": [
+    "war-room-1-p1.webp",
+    "war-room-1-p1-fog.webp",
+    "war-room-1-p1-shadow.webp",
+    "war-room-1-p2.webp",
+    "war-room-1-p2-fog.webp",
+    "war-room-1-p2-shadow.webp",
+    "war-room-2-p1.webp",
+    "war-room-2-p1-fog.webp",
+    "war-room-2-p1-shadow.webp",
+    "war-room-2-p2.webp",
+    "war-room-2-p2-fog.webp",
+    "war-room-2-p2-shadow.webp",
+    "war-room-3-p1.webp",
+    "war-room-3-p1-fog.webp",
+    "war-room-3-p1-shadow.webp",
+    "war-room-3-p2.webp",
+    "war-room-3-p2-fog.webp",
+    "war-room-3-p2-shadow.webp",
+    "workshop-1-p1.webp",
+    "workshop-1-p1-fog.webp",
+    "workshop-1-p1-shadow.webp",
+    "workshop-1-p2.webp",
+    "workshop-1-p2-fog.webp",
+    "workshop-1-p2-shadow.webp",
+    "workshop-2-p1.webp",
+    "workshop-2-p1-fog.webp",
+    "workshop-2-p1-shadow.webp",
+    "workshop-2-p2.webp",
+    "workshop-2-p2-fog.webp",
+    "workshop-2-p2-shadow.webp",
+    "workshop-3-p1.webp",
+    "workshop-3-p1-fog.webp",
+    "workshop-3-p1-shadow.webp",
+    "workshop-3-p2.webp",
+    "workshop-3-p2-fog.webp",
+    "workshop-3-p2-shadow.webp",
+    "squads-1-p1.webp",
+    "squads-1-p1-fog.webp",
+    "squads-1-p1-shadow.webp",
+    "squads-1-p2.webp",
+    "squads-1-p2-fog.webp",
+    "squads-1-p2-shadow.webp",
+    "squads-2-p1.webp",
+    "squads-2-p1-fog.webp",
+    "squads-2-p1-shadow.webp",
+    "squads-2-p2.webp",
+    "squads-2-p2-fog.webp",
+    "squads-2-p2-shadow.webp",
+    "squads-3-p1.webp",
+    "squads-3-p1-fog.webp",
+    "squads-3-p1-shadow.webp",
+    "squads-3-p2.webp",
+    "squads-3-p2-fog.webp",
+    "squads-3-p2-shadow.webp",
+    "heat-1-p1.webp",
+    "heat-1-p1-fog.webp",
+    "heat-1-p1-shadow.webp",
+    "heat-1-p2.webp",
+    "heat-1-p2-fog.webp",
+    "heat-1-p2-shadow.webp",
+    "heat-2-p1.webp",
+    "heat-2-p1-fog.webp",
+    "heat-2-p1-shadow.webp",
+    "heat-2-p2.webp",
+    "heat-2-p2-fog.webp",
+    "heat-2-p2-shadow.webp",
+    "heat-3-p1.webp",
+    "heat-3-p1-fog.webp",
+    "heat-3-p1-shadow.webp",
+    "heat-3-p2.webp",
+    "heat-3-p2-fog.webp",
+    "heat-3-p2-shadow.webp"
+  ]
+}

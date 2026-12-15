@@ -1,0 +1,1071 @@
+{
+  "version": 1,
+  "faction": "steampunk",
+  "canvas": 1254,
+  "boardFrame": {
+    "width": 6.08,
+    "height": 7.7287,
+    "anchor": [
+      0.5,
+      0.5711
+    ]
+  },
+  "canvasAnchor": [
+    0.5,
+    0.5711
+  ],
+  "drawOrder": [
+    "ground",
+    "walls-rear",
+    "hall",
+    "barracks",
+    "keep",
+    "forge",
+    "gate-annex",
+    "walls-front",
+    "gatehouse"
+  ],
+  "stations": [
+    "barracks",
+    "forge",
+    "gate-annex",
+    "hall"
+  ],
+  "layers": {
+    "ground": {
+      "files": {
+        "p1": {
+          "normal": "ground-p1.webp",
+          "fog": "ground-p1-fog.webp"
+        },
+        "p2": {
+          "normal": "ground-p2.webp",
+          "fog": "ground-p2-fog.webp"
+        }
+      },
+      "bounds": [
+        64,
+        260,
+        1190,
+        1112
+      ],
+      "rgbaSha256": "94465c8ab1402fe36a8cf80a73aae97eb0b25dc0f2ab81f25bb9206ea65a2e01"
+    },
+    "hall-1": {
+      "files": {
+        "p1": {
+          "normal": "hall-1-p1.webp",
+          "fog": "hall-1-p1-fog.webp",
+          "shadow": "hall-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "hall-1-p2.webp",
+          "fog": "hall-1-p2-fog.webp",
+          "shadow": "hall-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        152,
+        428,
+        337,
+        612
+      ],
+      "rgbaSha256": "fb6edf4a173d74583a7aca8b1e931ac2c0d867c147b7e8603ce9105234655bb9"
+    },
+    "hall-2": {
+      "files": {
+        "p1": {
+          "normal": "hall-2-p1.webp",
+          "fog": "hall-2-p1-fog.webp",
+          "shadow": "hall-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "hall-2-p2.webp",
+          "fog": "hall-2-p2-fog.webp",
+          "shadow": "hall-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        145,
+        400,
+        345,
+        613
+      ],
+      "rgbaSha256": "96e60885d6895cdb6df2aafc0f2da00e3a12219886d452f704bb2acf6ce749ce"
+    },
+    "hall-3": {
+      "files": {
+        "p1": {
+          "normal": "hall-3-p1.webp",
+          "fog": "hall-3-p1-fog.webp",
+          "shadow": "hall-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "hall-3-p2.webp",
+          "fog": "hall-3-p2-fog.webp",
+          "shadow": "hall-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        138,
+        360,
+        353,
+        613
+      ],
+      "rgbaSha256": "a2129de1434fdd8540d637f391048233dfaffd802b2caadc572276c479f10c36"
+    },
+    "barracks-1": {
+      "files": {
+        "p1": {
+          "normal": "barracks-1-p1.webp",
+          "fog": "barracks-1-p1-fog.webp",
+          "shadow": "barracks-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "barracks-1-p2.webp",
+          "fog": "barracks-1-p2-fog.webp",
+          "shadow": "barracks-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        832,
+        400,
+        964,
+        583
+      ],
+      "rgbaSha256": "e520ac78bc5d172a3e810129c5d8071682754d51005e2e853fa3eb97de4b5d41"
+    },
+    "barracks-2": {
+      "files": {
+        "p1": {
+          "normal": "barracks-2-p1.webp",
+          "fog": "barracks-2-p1-fog.webp",
+          "shadow": "barracks-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "barracks-2-p2.webp",
+          "fog": "barracks-2-p2-fog.webp",
+          "shadow": "barracks-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        780,
+        385,
+        955,
+        586
+      ],
+      "rgbaSha256": "21579a815985a9d5b2775ccdb743a43f60ac23c9f330704e04f5e981442d1576"
+    },
+    "barracks-3": {
+      "files": {
+        "p1": {
+          "normal": "barracks-3-p1.webp",
+          "fog": "barracks-3-p1-fog.webp",
+          "shadow": "barracks-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "barracks-3-p2.webp",
+          "fog": "barracks-3-p2-fog.webp",
+          "shadow": "barracks-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        733,
+        355,
+        961,
+        588
+      ],
+      "rgbaSha256": "9de28492b702592e08b4f1d836262e309f7cebd2ce77f1769f2d6e412289f6b4"
+    },
+    "forge-1": {
+      "files": {
+        "p1": {
+          "normal": "forge-1-p1.webp",
+          "fog": "forge-1-p1-fog.webp",
+          "shadow": "forge-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "forge-1-p2.webp",
+          "fog": "forge-1-p2-fog.webp",
+          "shadow": "forge-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        840,
+        675,
+        1030,
+        877
+      ],
+      "rgbaSha256": "f922f301005bfc87fbeac8d4937ce8833356c0aa719111c9d20c78c31e296f8a"
+    },
+    "forge-2": {
+      "files": {
+        "p1": {
+          "normal": "forge-2-p1.webp",
+          "fog": "forge-2-p1-fog.webp",
+          "shadow": "forge-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "forge-2-p2.webp",
+          "fog": "forge-2-p2-fog.webp",
+          "shadow": "forge-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        832,
+        667,
+        1037,
+        878
+      ],
+      "rgbaSha256": "fa0e47ad93647afdf39ae7bdf65b2de3b28e2ffd814e2588fd591d4991836a77"
+    },
+    "forge-3": {
+      "files": {
+        "p1": {
+          "normal": "forge-3-p1.webp",
+          "fog": "forge-3-p1-fog.webp",
+          "shadow": "forge-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "forge-3-p2.webp",
+          "fog": "forge-3-p2-fog.webp",
+          "shadow": "forge-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        825,
+        638,
+        1045,
+        878
+      ],
+      "rgbaSha256": "6a690f5ac7d6533d3900368959c5d10de0f28271a92a89a7f2a8739f7eda5825"
+    },
+    "gate-annex-1": {
+      "files": {
+        "p1": {
+          "normal": "gate-annex-1-p1.webp",
+          "fog": "gate-annex-1-p1-fog.webp",
+          "shadow": "gate-annex-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gate-annex-1-p2.webp",
+          "fog": "gate-annex-1-p2-fog.webp",
+          "shadow": "gate-annex-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        225,
+        754,
+        445,
+        903
+      ],
+      "rgbaSha256": "7665814e66602f220775cde512e51be207b5adebdc3a410902f6c66b18718337"
+    },
+    "gate-annex-2": {
+      "files": {
+        "p1": {
+          "normal": "gate-annex-2-p1.webp",
+          "fog": "gate-annex-2-p1-fog.webp",
+          "shadow": "gate-annex-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gate-annex-2-p2.webp",
+          "fog": "gate-annex-2-p2-fog.webp",
+          "shadow": "gate-annex-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        218,
+        723,
+        453,
+        904
+      ],
+      "rgbaSha256": "ea9773abd3089bc9f0a391e8e2af0d1f6b98b2e35436928fbd604a2c196cfe33"
+    },
+    "gate-annex-3": {
+      "files": {
+        "p1": {
+          "normal": "gate-annex-3-p1.webp",
+          "fog": "gate-annex-3-p1-fog.webp",
+          "shadow": "gate-annex-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gate-annex-3-p2.webp",
+          "fog": "gate-annex-3-p2-fog.webp",
+          "shadow": "gate-annex-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        210,
+        706,
+        460,
+        905
+      ],
+      "rgbaSha256": "f61906ecf3bbfefd5e3aa8ec419b4bb92513e297079cb09730235104ebb91fdc"
+    },
+    "keep-1": {
+      "files": {
+        "p1": {
+          "normal": "keep-1-p1.webp",
+          "fog": "keep-1-p1-fog.webp",
+          "shadow": "keep-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "keep-1-p2.webp",
+          "fog": "keep-1-p2-fog.webp",
+          "shadow": "keep-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        270,
+        344,
+        740,
+        774
+      ],
+      "rgbaSha256": "701fb4ca5b35280183f9d70350e7740b95a71e4260a85514b746aedb3e8313b9"
+    },
+    "keep-2": {
+      "files": {
+        "p1": {
+          "normal": "keep-2-p1.webp",
+          "fog": "keep-2-p1-fog.webp",
+          "shadow": "keep-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "keep-2-p2.webp",
+          "fog": "keep-2-p2-fog.webp",
+          "shadow": "keep-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        270,
+        302,
+        740,
+        774
+      ],
+      "rgbaSha256": "f6f63e16ba81825f74e025cd9df02042a0ff8daf88b5466f3abacfe6e4871b46"
+    },
+    "keep-3": {
+      "files": {
+        "p1": {
+          "normal": "keep-3-p1.webp",
+          "fog": "keep-3-p1-fog.webp",
+          "shadow": "keep-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "keep-3-p2.webp",
+          "fog": "keep-3-p2-fog.webp",
+          "shadow": "keep-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        271,
+        252,
+        740,
+        775
+      ],
+      "rgbaSha256": "76531f1e31218b3e9dcd768af12e991e503de053a9a93f0ba5f4c45a3a507fdc"
+    },
+    "gatehouse-1": {
+      "files": {
+        "p1": {
+          "normal": "gatehouse-1-p1.webp",
+          "fog": "gatehouse-1-p1-fog.webp",
+          "shadow": "gatehouse-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gatehouse-1-p2.webp",
+          "fog": "gatehouse-1-p2-fog.webp",
+          "shadow": "gatehouse-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        497,
+        861,
+        757,
+        1105
+      ],
+      "rgbaSha256": "9e6611da7cc56d83e79478516229c11dd4adafc1ff95738ac33a488d382e5b52"
+    },
+    "gatehouse-2": {
+      "files": {
+        "p1": {
+          "normal": "gatehouse-2-p1.webp",
+          "fog": "gatehouse-2-p1-fog.webp",
+          "shadow": "gatehouse-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gatehouse-2-p2.webp",
+          "fog": "gatehouse-2-p2-fog.webp",
+          "shadow": "gatehouse-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        462,
+        809,
+        792,
+        1108
+      ],
+      "rgbaSha256": "1fe93e9bce3468f9ffbeca4c4bc9309fa1f46dbce83c84ba2667134605c375b8"
+    },
+    "gatehouse-3": {
+      "files": {
+        "p1": {
+          "normal": "gatehouse-3-p1.webp",
+          "fog": "gatehouse-3-p1-fog.webp",
+          "shadow": "gatehouse-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "gatehouse-3-p2.webp",
+          "fog": "gatehouse-3-p2-fog.webp",
+          "shadow": "gatehouse-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        442,
+        729,
+        812,
+        1110
+      ],
+      "rgbaSha256": "90730c4f0b9d3b4501caf3885de58e68c222fdff6892e237223b450f2957f1ae"
+    },
+    "walls-rear-1": {
+      "files": {
+        "p1": {
+          "normal": "walls-rear-1-p1.webp",
+          "fog": "walls-rear-1-p1-fog.webp",
+          "shadow": "walls-rear-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-rear-1-p2.webp",
+          "fog": "walls-rear-1-p2-fog.webp",
+          "shadow": "walls-rear-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        71,
+        190,
+        1185,
+        1000
+      ],
+      "rgbaSha256": "5f607a0c25ef709cbd297d57e88a34529284ed676797a2eacd7aefb406ebb703"
+    },
+    "walls-rear-2": {
+      "files": {
+        "p1": {
+          "normal": "walls-rear-2-p1.webp",
+          "fog": "walls-rear-2-p1-fog.webp",
+          "shadow": "walls-rear-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-rear-2-p2.webp",
+          "fog": "walls-rear-2-p2-fog.webp",
+          "shadow": "walls-rear-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        65,
+        107,
+        1194,
+        999
+      ],
+      "rgbaSha256": "c1f855d37869b826db6ecb569c8a1e9e45a32b183160f5ff1dcf8eea54d4f217"
+    },
+    "walls-rear-3": {
+      "files": {
+        "p1": {
+          "normal": "walls-rear-3-p1.webp",
+          "fog": "walls-rear-3-p1-fog.webp",
+          "shadow": "walls-rear-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-rear-3-p2.webp",
+          "fog": "walls-rear-3-p2-fog.webp",
+          "shadow": "walls-rear-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        73,
+        98,
+        1185,
+        1000
+      ],
+      "rgbaSha256": "aba1f006195feb215ea85e600bd16ae3f87801a3450cc5fd3caa32fa49a16831"
+    },
+    "walls-front-1": {
+      "files": {
+        "p1": {
+          "normal": "walls-front-1-p1.webp",
+          "fog": "walls-front-1-p1-fog.webp",
+          "shadow": "walls-front-1-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-front-1-p2.webp",
+          "fog": "walls-front-1-p2-fog.webp",
+          "shadow": "walls-front-1-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        66,
+        640,
+        1189,
+        1111
+      ],
+      "rgbaSha256": "26f53c542f5d8d4daddc155f308a24ee9a300f4e43109533fcb8852143906fd8"
+    },
+    "walls-front-2": {
+      "files": {
+        "p1": {
+          "normal": "walls-front-2-p1.webp",
+          "fog": "walls-front-2-p1-fog.webp",
+          "shadow": "walls-front-2-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-front-2-p2.webp",
+          "fog": "walls-front-2-p2-fog.webp",
+          "shadow": "walls-front-2-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        55,
+        640,
+        1199,
+        1110
+      ],
+      "rgbaSha256": "9282e5d07fe413f1a136e372009d4bd7eb3bd150b958ba49f24c0aa335a37639"
+    },
+    "walls-front-3": {
+      "files": {
+        "p1": {
+          "normal": "walls-front-3-p1.webp",
+          "fog": "walls-front-3-p1-fog.webp",
+          "shadow": "walls-front-3-p1-shadow.webp"
+        },
+        "p2": {
+          "normal": "walls-front-3-p2.webp",
+          "fog": "walls-front-3-p2-fog.webp",
+          "shadow": "walls-front-3-p2-shadow.webp"
+        }
+      },
+      "bounds": [
+        70,
+        640,
+        1187,
+        1111
+      ],
+      "rgbaSha256": "b6bf57c6eeabc1267e9d5c6b4e58bde6c4acd94752cd5b6d99f2866b283808ce"
+    }
+  },
+  "registrations": {
+    "hall-1": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "sourceBounds": [
+        83,
+        169,
+        277,
+        362
+      ],
+      "targetBounds": [
+        152,
+        410,
+        337,
+        612
+      ]
+    },
+    "hall-2": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "sourceBounds": [
+        75,
+        134,
+        289,
+        362
+      ],
+      "targetBounds": [
+        145,
+        380,
+        345,
+        613
+      ]
+    },
+    "hall-3": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "sourceBounds": [
+        62,
+        72,
+        308,
+        362
+      ],
+      "targetBounds": [
+        138,
+        345,
+        353,
+        613
+      ]
+    },
+    "barracks-1": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "sourceBounds": [
+        65,
+        0,
+        306,
+        335
+      ],
+      "targetBounds": [
+        790,
+        400,
+        1005,
+        583
+      ]
+    },
+    "barracks-2": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "sourceBounds": [
+        33,
+        0,
+        323,
+        333
+      ],
+      "targetBounds": [
+        727,
+        385,
+        1007,
+        586
+      ]
+    },
+    "barracks-3": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "sourceBounds": [
+        14,
+        0,
+        343,
+        336
+      ],
+      "targetBounds": [
+        687,
+        355,
+        1007,
+        588
+      ]
+    },
+    "forge-1": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "sourceBounds": [
+        79,
+        86,
+        288,
+        308
+      ],
+      "targetBounds": [
+        840,
+        675,
+        1030,
+        877
+      ]
+    },
+    "forge-2": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "sourceBounds": [
+        64,
+        68,
+        300,
+        311
+      ],
+      "targetBounds": [
+        832,
+        650,
+        1037,
+        878
+      ]
+    },
+    "forge-3": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "sourceBounds": [
+        55,
+        32,
+        313,
+        314
+      ],
+      "targetBounds": [
+        825,
+        620,
+        1045,
+        878
+      ]
+    },
+    "gate-annex-1": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        0,
+        1086,
+        362,
+        1448
+      ],
+      "sourceBounds": [
+        56,
+        125,
+        305,
+        294
+      ],
+      "targetBounds": [
+        225,
+        745,
+        445,
+        903
+      ]
+    },
+    "gate-annex-2": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        362,
+        1086,
+        724,
+        1448
+      ],
+      "sourceBounds": [
+        50,
+        87,
+        318,
+        293
+      ],
+      "targetBounds": [
+        218,
+        715,
+        453,
+        904
+      ]
+    },
+    "gate-annex-3": {
+      "atlas": "sources/stations.png",
+      "cell": [
+        724,
+        1086,
+        1086,
+        1448
+      ],
+      "sourceBounds": [
+        36,
+        53,
+        337,
+        293
+      ],
+      "targetBounds": [
+        210,
+        685,
+        460,
+        905
+      ]
+    },
+    "keep-1": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "sourceBounds": [
+        18,
+        36,
+        347,
+        338
+      ],
+      "targetBounds": [
+        270,
+        332,
+        740,
+        775
+      ]
+    },
+    "keep-2": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "sourceBounds": [
+        29,
+        18,
+        347,
+        338
+      ],
+      "targetBounds": [
+        270,
+        272,
+        740,
+        775
+      ]
+    },
+    "keep-3": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "sourceBounds": [
+        43,
+        9,
+        342,
+        342
+      ],
+      "targetBounds": [
+        270,
+        176,
+        740,
+        775
+      ]
+    },
+    "gatehouse-1": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "sourceBounds": [
+        71,
+        137,
+        292,
+        344
+      ],
+      "targetBounds": [
+        497,
+        830,
+        757,
+        1105
+      ]
+    },
+    "gatehouse-2": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "sourceBounds": [
+        33,
+        72,
+        332,
+        343
+      ],
+      "targetBounds": [
+        462,
+        760,
+        792,
+        1108
+      ]
+    },
+    "gatehouse-3": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "sourceBounds": [
+        21,
+        7,
+        347,
+        343
+      ],
+      "targetBounds": [
+        442,
+        685,
+        812,
+        1110
+      ]
+    },
+    "walls-rear-1": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "sourceBounds": [
+        17,
+        98,
+        345,
+        340
+      ],
+      "targetBounds": [
+        71,
+        190,
+        1185,
+        1000
+      ]
+    },
+    "walls-rear-2": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "sourceBounds": [
+        17,
+        75,
+        347,
+        340
+      ],
+      "targetBounds": [
+        65,
+        106,
+        1195,
+        1000
+      ]
+    },
+    "walls-rear-3": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "sourceBounds": [
+        16,
+        51,
+        350,
+        340
+      ],
+      "targetBounds": [
+        73,
+        98,
+        1185,
+        1000
+      ]
+    },
+    "walls-front-1": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        0,
+        1086,
+        362,
+        1448
+      ],
+      "sourceBounds": [
+        20,
+        197,
+        340,
+        343
+      ],
+      "targetBounds": [
+        66,
+        640,
+        1189,
+        1111
+      ]
+    },
+    "walls-front-2": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        362,
+        1086,
+        724,
+        1448
+      ],
+      "sourceBounds": [
+        17,
+        197,
+        343,
+        343
+      ],
+      "targetBounds": [
+        54,
+        640,
+        1200,
+        1110
+      ]
+    },
+    "walls-front-3": {
+      "atlas": "sources/defenses.png",
+      "cell": [
+        724,
+        1086,
+        1086,
+        1448
+      ],
+      "sourceBounds": [
+        18,
+        190,
+        342,
+        343
+      ],
+      "targetBounds": [
+        69,
+        640,
+        1187,
+        1111
+      ]
+    }
+  },
+  "sourceSha256": {
+    "sources/stations.png": "05b67ba32ca3df47e72ccdf1702e25ceef21daa5f0b51fc8ef75646f4ce2f512",
+    "sources/defenses.png": "17034ce922fb402816d85cec4527b829b41413667421a31134302a0c709cd85a"
+  },
+  "sharedGround": "../../vanguard/v3/ground-p1.webp",
+  "sharedGroundSha256": "df64596e7a939cba702134104bc0b3e26b08eb1378711a8379585c428c522ebd"
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "name": "environment",
+    "prompt": "Production background-extraction / precise-object-edit. Reference is approved Vanguard HQ. Produce its SHARED ENVIRONMENT PLATE with ALL BUILDINGS REMOVED. Preserve exact isometric camera, same1254square composition, outer ground footprint, gate stairs footprint and entire ring of limestone curtain walls and round blue-roof perimeter towers, stone coping, planted borders, flowering shrubs, trees, small wood fences, courtyard sun medallion, mossy irregular paving. Remove central main keep INCLUDING its low side wings, rear-left rose-window Hall, rear-right long Barracks, front-left low annex, front-right round Forge, AND front center gatehouse with its paired gate turrets. Remove crates immediately attached to buildings. Replace ONLY their vacated footprints with naturally continuing courtyard stone paving and modest planted edges; no holes and no implied raised foundations. Keep the front entrance as a clear open gap in curtain wall leading onto the existing stairs, no arch or turret there. Retain all separate perimeter corner towers. It must remain a lush characterful complete terrain diorama with enough unobstructed internal space for removable modular buildings; do not fill vacated sockets with trees or props. Keep original rich detailed miniature rendering and color, substantial stone geometry, contact shadows and sharedground. No procedural texture look, no change of framing or perspective, no new geometry outside existing boundary. Genuine transparent background outside terrain, no text/UI/people. Entire compound uncropped."
+  },
+  {
+    "name": "keep-3",
+    "prompt": "Production edit of attached approved Vanguard HQ. Isolate ONLY the broad central MAIN KEEP and its immediately attached low wings, doorway, stairs and short foundation retaining wall. Remove every other object including separate rear-left Hall, rear-right Barracks, front annex, Forge, outer curtain walls, perimeter towers, gatehouse, courtyard paving, gardens, crates, all vegetation. The keep must remain EXACTLY the same chunky broad stone castle, blue roofs and warm nuanced masonry, squat substantial corner turrets, central pyramidal blue roof, gold finial, same proportions and isometric camera. Do not redesign, make taller, narrow, gild or add stories. Preserve its attached broad left and right low roof wings and front entrance staircase; these give it weight. Full standalone keep on genuine transparent background with generous margin, no cast shadow or display pad. No text. This is direct source isolation for modular production, matching the approved reference."
+  },
+  {
+    "name": "keep-2",
+    "prompt": "Production edit reference Vanguard keep to its TIER II version. Preserve same broad attached wings, footprint, camera, substantial chunky stone walls, entrance stairs and shared architectural family. Remove ONLY the highest square central pavilion and its tall blue pyramidal roof, replacing it with a lower broad blue hipped roof seated inside the main battlement terrace. Keep the three squat corner turrets and their blue conical roofs, main stone hall, heavy eaves and lower wings. Reads as a strong broad fortress, less grand than reference but not narrow or tiny. Same fine detailed warm limestone/slate/gold miniature rendering. Isolated complete building on genuine transparent background, no ground, vegetation, display pad, cast shadow, text or surrounding objects, generous margins."
+  },
+  {
+    "name": "keep-1",
+    "prompt": "Production edit isolated Vanguard keep reference into TIER I, the common earliest version in SAME chunky family. Preserve full broad attached lower wings, entrance position and stairs, ground footprint, camera and stone/slate materials. Lower the main hall by ONE full stone window story. Replace three blue-roof round turrets with shorter plain crenellated stone corner posts (no conical caps). Keep broad single blue hipped main roof low inside battlements, plain timber eaves instead of gilded corbels, one blue banner by entry. It must remain a weighty stone keep with presence, not a hut, narrow tower or toy. Same fine detailed warm limestone, deep slate roofs and nuanced miniature lighting. No ground pad, surrounding scenery, plants, shadow, text. Genuine transparent background with whole structure inside margins."
+  },
+  {
+    "name": "hall-1",
+    "prompt": "Isolate the Vanguard REAR-LEFT HALL from the approved compound reference as a standalone production sprite. Exactly its broad chunky limestone ceremonial hall with steep straight blue slate gable roof, thick buttressed facade, round gold rose window, blank blue drape above wooden arched doorway, small solid attached side porch if present. Preserve same broad proportions, fine warm stone texture, slate tile scale and isometric camera as reference. This is TIER I, sturdy and modest, not a tall cathedral. Remove keep, perimeter towers/walls, flagpoles, all plants, paving and surrounding objects. No display base or cast shadow. Whole isolated building on genuine transparent background with generous margins. No text."
+  },
+  {
+    "name": "hall-2",
+    "prompt": "Upgrade isolated Vanguard Hall reference to TIER II while keeping same chunky broad footprint, rose-window facade, blue drape, entry stairs, side aisle and camera. Add a substantial raised stone clerestory above the side aisle, raising main blue slate gable roof by one arched window band. Double-layer roof silhouette, thick buttresses, richer stone cornice. It stays broad and grounded, not a spire or narrow cathedral. Fine warm limestone and deep slate miniature style identical to source. No ground/display pad, surrounding scenery, shadow, text. Transparent background and full building margin."
+  },
+  {
+    "name": "hall-3",
+    "prompt": "Upgrade reference isolated Vanguard Hall to TIER III. Preserve broad chunky nave, existing two levels of arched windows, rose-window facade, blue drape and entry stairs. Add a substantial square BLUE HIP-ROOF LANTERN pavilion centered on the ridge, wide low stone gallery with four arched windows, NOT a needle spire. Roof gains heavy gold-capped ridges, stone pinnacles at two gable corners and deeper cornice. Grand civic building that remains broad and stout, same foundation and camera. Identical warm detailed limestone blue slate miniature material style. No scenery, ground, display base, shadow or text. Genuine transparent background whole building with margin."
+  },
+  {
+    "name": "barracks-1",
+    "prompt": "Production isolated REAR-RIGHT BARRACKS from reference Vanguard compound. Preserve approved building's chunky limestone single-story long hall, deep straight blue slate gable roof, thick end piers, wooden arched central door and two arched windows, two small roof dormers. Roof ridge diagonal upper-left to lower-right, long facade faces lower-left exactly like reference. No military weapons or emblems. TIER I sturdy modest barracks, not shed or narrow tower. Same warm nuanced miniature masonry and slate, substantial eaves. Remove every other building, all walls, gardens, crates, paving, ground and shadows. Genuine transparent background, wholebuilding with margin. No text."
+  },
+  {
+    "name": "barracks-2",
+    "prompt": "Upgrade reference isolated Vanguard Barracks to TIER II. Same camera, chunky limestone, deep blue slate roof and gabled ends. Extend LONG FACADE by two additional window bays, wider along same diagonal wall orientation, retaining central doorway and stairs. Add heavy stone buttresses and a third dormer. Do not turn into a tower, keep one story. Fine warm detailed miniature game style exactly reference. Isolated transparent background, no ground/display pad, plants, surrounding objects, cast shadow or text, full building with margins."
+  },
+  {
+    "name": "forge-1",
+    "prompt": "Isolate ONLY front-right FORGE from approved Vanguard compound reference. Broad squat round limestone furnace body, heavy blue slate conical hood, ONE stout bent copper chimney, large arched orange fire opening, two thick side stone piers. Exactly same chunky weighty miniature style, warm nuanced stone and slate, isometric camera. TIER I. Remove all walls, foliage, paving, surrounding buildings, floor pad and cast shadow. Complete isolated building on genuine transparent background with margins. No text, no flying particles or effects."
+  },
+  {
+    "name": "forge-2",
+    "prompt": "Upgrade isolated Vanguard Forge reference to TIER II. Preserve same broad round limestone furnace body, large orange arched fire mouth, two stone piers, deep blue slate hood, existing bent copper vent and isometric camera. Add a SECOND stout copper vent just behind first, iron reinforcement belt around body and heavier corbelled roof eave. Slightly taller furnace body but same grounded chunky identity and footprint. Structural upgrade clearly additive, not swapping roof for a dome. Match warm textured miniature reference. No ground, pad, scenery, particles, cast shadow or text. Genuine transparent background, full sprite with margins."
+  },
+  {
+    "name": "forge-3",
+    "prompt": "Upgrade isolated Vanguard Forge reference to TIER III. Preserve round chunky limestone body, broad blue slate hood, large orange fire arch, stone side piers, BOTH bent copper vents and iron reinforcement belt. Add a THIRD copper vent behind them, a second dark riveted belt below first, larger stone buttress caps, copper roof ribs and small gold crest above fire arch. Slightly grander taller body within same footprint, every earlier structural feature retained. Same fine detailed warm stone slate copper miniature style and camera. No ground/display base, scene, cast shadow, particles or text. Genuine transparent background, whole object with margins."
+  },
+  {
+    "name": "barracks-3",
+    "prompt": "Upgrade isolated Vanguard Barracks reference to TIER III. Preserve wide long stone hall footprint, same diagonal ridge direction, central doorway/stairs, existing buttresses, three dormers and isometric camera. Add raised continuous timber-and-stone loft above ground-floor arched windows, stronger taller double-pitched blue slate roof with three substantial dormers, thicker stone end piers and restrained gold ridge caps. Broad wall-aligned barracks remains much wider than tall, not tower or castle. Same fine chunky warm limestone blue slate miniature family, no weapon emblems. Transparent isolated complete building, no ground, plants, surroundingobjects, cast shadow or text, generous margin."
+  },
+  {
+    "name": "gate-annex-1",
+    "prompt": "Isolate only FRONT-LEFT GATE ANNEX from approved Vanguard compound reference. Chunky broad low limestone civic annex, deep straight blue slate gable roof running almost horizontally with slight isometric slope down-right, thick stone corner piers, central wooden arched door and two arched windows, stone roof caps. This is TIER I, general-purpose annex, no military or game-mode emblems. Match reference solid substantial miniature architecture and nuanced warm stone/slate materials, not a flat shed. Remove front wall so whole building including feet is visible; remove all other buildings, plants, ground/paving/pad and cast shadow. Genuine transparent background, generous margin, no text."
+  },
+  {
+    "name": "gate-annex-2",
+    "prompt": "Upgrade isolated Vanguard gate annex reference to TIER II. Preserve same broad chunky limestone civic building, central arched door, two windows, near-horizontal long facade orientation and foundation. Replace simple gable roof with deeper blue slate HIPPED roof and substantial central stone dormer, add heavy buttresses and stone cornice. Do not add a second full story or military emblems. Same fine warm stone/slate miniature style, camera and lighting. Full building on genuine transparent background no ground/pad/plants/cast shadow/text, generous margin."
+  },
+  {
+    "name": "gate-annex-3",
+    "prompt": "Upgrade isolated Vanguard civic gate annex reference to TIER III. Preserve broad stout limestone annex, near-horizontal long facade, existing hipped blue slate roof, central stone dormer, arched door, windows and substantial buttresses. Enlarge the dormer into a wide low upper stone pavilion with three arched windows and its own blue hipped roof, add a small side arch bay on left, restrained gold roof caps and deeper corbel cornice. Remains a low wide annex, not tower or second keep. Same fine chunky warm limestone/slate miniature materials and camera. No military emblems, ground, pad, scenery, plants, shadow or text. Genuine transparent background with full object and margin."
+  },
+  {
+    "name": "environment-1",
+    "prompt": "Edit the EMPTY Vanguard environment plate reference into TIER I perimeter defenses. Change ONLY curtain walls and perimeter towers. Same exact terrain footprint, all courtyard paving, medallion, planted borders, trees, fences, entrance stairs, camera,1254square framing. Make curtain walls LOW and COMMON, roughly half current height, thick plain stone coping with a few simple crenels, no corbel gallery. Replace every tall blue-roof perimeter tower with squat plain square stone posts with simple flat crenellated tops, NO blue roofs. Reveal/continue paving and planted borders naturally behind lowered walls. Keep mature nuanced miniature warm limestone and vegetation detail, no flat procedural texture. Still no buildings inside and no entrance gatehouse. Exact same outline and entry gap. Genuine transparent outside terrain, whole compound uncropped, no text/UI/people."
+  },
+  {
+    "name": "environment-2",
+    "prompt": "Edit empty Vanguard environment reference to TIER II perimeter defenses. Change ONLY walls and posts. Keep exact1254 framing, camera, outer ground footprint, entrance gap/stairs, courtyard medallion, irregular paving, all planted borders/trees/fences. Build curtain walls taller than common version with continuous crenellations, thick coping and visible wall-walk. Corner posts become stout SQUARE crenellated watch platforms with projecting stone corbel courses, flat tops, NO blue conical roofs and no round towers yet. Still no interior buildings or gatehouse. Preserve finely painted dimensional warm limestone, lush vegetation and same ground, no procedural textures. Transparent outside unchanged compound, full uncropped scene, no text/UI/people."
+  },
+  {
+    "name": "terrain",
+    "prompt": "Production layer extraction of reference EMPTY Vanguard environment. Remove EVERY limestone curtain wall, corner stone post and tower, leaving ONLY the exact existing physical terrain slab: irregular mossy courtyard paving, sun medallion at right-center, planted borders with small trees/flowers/shrubs, low wooden fences, outside stone retaining lip, front entrance stairs. No buildings or walls at all. Reconstruct natural paving immediately under removed walls while preserving physical outer ground footprint (same notched hex-compound shape and front stair projection) and all surviving garden positions. Do NOT widen or move terrain. Backmost terrain corner remains below former rear post, not up at old tower top. Keep same1254square frame, camera, lighting and richly detailed miniature style. Transparent outside terrain. No new objects, tall vegetation in building sockets, text/UI/people. Whole terrain slab uncropped. This is the shared immutable ground layer, all architecture is composited separately."
+  }
+]

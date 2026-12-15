@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 -28 568 568">
+  <!-- Vanguard: the Captain's visor mask under its crest. Round joins keep every tip smooth. -->
+  <g fill="#000" stroke="#000" stroke-width="12" stroke-linejoin="round">
+    <path d="M256 20 L284 150 L256 222 L228 150 Z"/>
+    <path fill-rule="evenodd" d="M36 150 L256 262 L476 150 C482 236 454 302 400 324 L304 350 L256 470 L208 350 L112 324 C58 302 30 236 36 150 Z
+      M98 212 L216 272 C198 298 162 304 136 292 C114 282 102 254 98 212 Z
+      M414 212 L296 272 C314 298 350 304 376 292 C398 282 410 254 414 212 Z"/>
+  </g>
+</svg>

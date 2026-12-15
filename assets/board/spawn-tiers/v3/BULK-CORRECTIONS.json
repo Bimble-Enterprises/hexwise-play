@@ -1,0 +1,13 @@
+{
+  "method": "Built-in ImageGen",
+  "assets": [
+    {
+      "faction": "steampunk",
+      "prompt": "Use case: precise-object-edit. Upgrade the PROPORTIONS of this broad twin-boiler structure, preserving its broad heavy silhouette. Keep the BASE WIDTH, CYLINDER DIAMETERS, two amber dome sizes, pipe thicknesses and rendering style UNCHANGED. Increase the height of each brass BOILER CYLINDER below its amber dome by about FIFTY PERCENT. Keep it a BROAD HEAVY machine with two FAT boilers, not two thin chimneys. Enlarge the blue armor panels, center pressure gauge and gray stone footing to suit the new heavier engine. The overall silhouette should be roughly AS TALL AS WIDE, not a skinny tower. Match existing thick black contours, cel shaded gold/copper/blue color. Genuine transparent background with no exterior haze, no shadow, no scenery, no text. One complete sprite, ample margins."
+    },
+    {
+      "faction": "monsters",
+      "prompt": "Use case: precise-object-edit. Upgrade the PROPORTIONS of this broad twin-lantern shrine while preserving its broad heavy silhouette. Keep the full BASE WIDTH, BOTH LANTERN CHAMBER WIDTHS, pointed roof finial sizes, chunky stone thickness and rocky footing width UNCHANGED. Increase the HEIGHT of both green flame chambers and their stone supports by about FIFTY PERCENT. Two FAT robust stone lanterns with wide vivid green windows, not two skinny obelisks or thin pencils. Retain crooked roofs, chunky stone skull relief, broad blue scarf and large stone footing. Overall silhouette roughly AS TALL AS WIDE. Match exact thick black contours and broad cel shaded gray stone/green flame/blue scarf style. Genuine transparent background, no exterior haze, no cast shadow, no scenery, no text. One complete sprite with ample margins."
+    }
+  ]
+}

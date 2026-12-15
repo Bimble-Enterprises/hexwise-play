@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=hexwise" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" href="/favicon-32.png?v=hexwise" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=hexwise-dark" sizes="180x180" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#f8edcf" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Painted before any script or stylesheet loads, so moving between pages (the Play and
+         Online tabs are separate page loads) never flashes the browser's default white. -->
+    <style>html, body { background: #05080d; }</style>
+    <!-- viewport-fit=cover is what makes env(safe-area-inset-*) (already used in BottomBar.tsx)
+         actually resolve to non-zero values on notched/Dynamic Island devices. Locking the scale
+         disables the browser's own pinch-zoom, which would otherwise fight the board's own
+         pan/zoom camera (camera.ts) — the app handles that gesture itself. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Hexwise" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Hexwise</title>
+    <script type="module" crossorigin src="/assets/index-k67zbLkV.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

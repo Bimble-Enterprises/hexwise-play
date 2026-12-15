@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "canvas": [
+    543,
+    724
+  ],
+  "reactionSheet": "../reaction-sheet.png",
+  "cell": 0,
+  "cellRect": [
+    0,
+    0,
+    543,
+    724
+  ],
+  "medals": {
+    "hex-service": {
+      "source": "sources/hex-service.png",
+      "file": "hex-service.webp",
+      "sourceRect": [
+        116,
+        31,
+        384,
+        481
+      ],
+      "seatedLayer": "hex-service-seated.webp",
+      "chestRect": [
+        297,
+        421,
+        15,
+        26
+      ]
+    },
+    "star": {
+      "source": "sources/star.png",
+      "file": "star.webp",
+      "sourceRect": [
+        110,
+        33,
+        407,
+        483
+      ],
+      "seatedLayer": "star-seated.webp",
+      "chestRect": [
+        313,
+        422,
+        15,
+        25
+      ]
+    },
+    "hex-veteran": {
+      "source": "sources/hex-veteran.png",
+      "file": "hex-veteran.webp",
+      "sourceRect": [
+        127,
+        33,
+        381,
+        492
+      ],
+      "seatedLayer": "hex-veteran-seated.webp",
+      "chestRect": [
+        329,
+        420,
+        15,
+        26
+      ]
+    },
+    "shield": {
+      "source": "sources/shield.png",
+      "file": "shield.webp",
+      "sourceRect": [
+        99,
+        71,
+        419,
+        442
+      ],
+      "seatedLayer": "shield-seated.webp",
+      "chestRect": [
+        346,
+        422,
+        13,
+        17
+      ]
+    },
+    "laurel": {
+      "source": "sources/laurel.png",
+      "file": "laurel.webp",
+      "sourceRect": [
+        40,
+        94,
+        473,
+        446
+      ],
+      "seatedLayer": "laurel-seated.webp",
+      "chestRect": [
+        344,
+        441,
+        17,
+        12
+      ]
+    },
+    "teal-ribbon": {
+      "source": "sources/teal-ribbon.png",
+      "file": "teal-ribbon.webp",
+      "sourceRect": [
+        46,
+        158,
+        466,
+        358
+      ],
+      "seatedLayer": "teal-ribbon-seated.webp",
+      "chestRect": [
+        298,
+        413,
+        24,
+        9
+      ]
+    }
+  },
+  "stages": {
+    "fresh": [],
+    "mid-career": [
+      "hex-service",
+      "teal-ribbon"
+    ],
+    "decorated": [
+      "hex-service",
+      "star",
+      "hex-veteran",
+      "shield",
+      "laurel",
+      "teal-ribbon"
+    ]
+  }
+}
